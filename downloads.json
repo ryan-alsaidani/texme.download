@@ -1,7 +1,7 @@
 {
   "android": {
     "label": "Android",
-    "file": "Texme-Android.apk"
+    "file": "app-release.apk"
   },
   "ios": {
     "label": "iOS",
