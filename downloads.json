@@ -2,21 +2,5 @@
   "android": {
     "label": "Android",
     "file": "app-release.apk"
-  },
-  "ios": {
-    "label": "iOS",
-    "file": "Texme-iOS.ipa"
-  },
-  "windows": {
-    "label": "Windows",
-    "file": "Texme-Windows.exe"
-  },
-  "macos": {
-    "label": "macOS",
-    "file": "Texme-macOS.dmg"
-  },
-  "linux": {
-    "label": "Linux",
-    "file": "Texme-Linux.AppImage"
   }
 }
