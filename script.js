@@ -58,7 +58,7 @@ function setLanguage(lang) {
   document.body.dir = lang === "ar" ? "rtl" : "ltr";
   document.querySelectorAll("[data-i18n]").forEach(el => {
     const key = el.dataset.i18n;
-    if (translations[lang][key]) el.textContent = translations[lang][key];
+    if (translations[lang][key]) el.textContent = translations[lang][key].replace("{year}", new Date().getFullYear());
   });
   languageButton.querySelector("b").textContent = lang.toUpperCase();
   languageButton.setAttribute("aria-label", lang === "en" ? "Switch to Arabic" : "التبديل إلى الإنجليزية");
