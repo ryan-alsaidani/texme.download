@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#08040f">
+  <meta name="description" content="Texme — chat, share and connect with your friends.">
+  <title>Texme — Chat. Share. Connect.</title>
+  <link rel="icon" href="assets/texme-logo.png">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <div class="ambient ambient-a"></div><div class="ambient ambient-b"></div>
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="Texme home">
+      <img src="assets/texme-logo.png" alt="" class="brand-mark"><span>Texme</span>
+    </a>
+    <button class="menu-toggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
+    <nav class="nav-links">
+      <a href="#home" data-i18n="navHome">Home</a>
+      <a href="#features" data-i18n="navFeatures">Features</a>
+      <a href="#experience" data-i18n="navExperience">Experience</a>
+      <a href="#download" data-i18n="navDownload">Download</a>
+    </nav>
+    <button class="language-toggle" id="languageToggle" type="button"><span>文</span><b>EN</b><i>⌄</i></button>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-copy reveal">
+        <div class="eyebrow"><span class="pulse-dot"></span><span data-i18n="eyebrow">A fresh way to stay close</span></div>
+        <h1>Texme<span class="title-period">.</span></h1>
+        <h2 data-i18n="heroLine">Chat. Share. Connect.</h2>
+        <p data-i18n="heroText">A modern space to talk with your friends — one-on-one or together in groups.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#download"><span class="download-icon">↓</span><span data-i18n="downloadNow">Download Texme</span></a>
+          <a class="button button-quiet" href="#features" data-i18n="discover">Discover more <span>↘</span></a>
+        </div>
+        <div class="hero-note"><span class="tiny-orbit"></span><span data-i18n="heroNote">Your conversations, your style.</span></div>
+      </div>
+      <div class="hero-visual reveal">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="holo-sphere sphere-one"></div><div class="holo-sphere sphere-two"></div>
+        <div class="device phone-device">
+          <div class="device-camera"></div>
+          <img src="assets/screen-messages.png" alt="Texme messages screen">
+        </div>
+        <div class="device laptop-device">
+          <div class="laptop-top">
+            <div class="laptop-bar"><span></span><span></span><span></span></div>
+            <div class="laptop-content">
+              <div class="mock-sidebar"><b>Texme</b><small>Best Friends</small><small>Gaming Squad</small><small>Family</small></div>
+              <div class="mock-chat">
+                <div class="mock-message received" data-i18n="mockHello">Hey! Check this out 😍</div>
+                <div class="inline-gif"><div class="gif-art">GIF</div><span>✨</span></div>
+                <div class="mock-message sent" data-i18n="mockReply">That’s so cool!</div>
+                <div class="mock-input"><span data-i18n="mockType">Type a message…</span><b>➤</b></div>
+              </div>
+            </div>
+          </div>
+          <div class="laptop-base"></div>
+        </div>
+        <div class="floating-chip chip-a">✦ <span data-i18n="chipOne">Made to connect</span></div>
+        <div class="floating-chip chip-b">GIF <span data-i18n="chipTwo">in the conversation</span></div>
+      </div>
+    </section>
+
+    <section class="section feature-intro" id="features">
+      <div class="section-heading reveal"><span class="eyebrow" data-i18n="sectionOne">MADE FOR EVERYDAY CONVERSATIONS</span><h2 data-i18n="featureTitle">More than just messages.</h2><p data-i18n="featureLead">The essentials for expressing yourself and keeping your people close.</p></div>
+      <div class="feature-grid">
+        <article class="feature-card reveal">
+          <div class="holo-icon icon-person"><span>♙</span><i></i></div><h3 data-i18n="individualTitle">One-on-one chats</h3><p data-i18n="individualText">Enjoy private conversations with friends, one person at a time.</p><b class="card-index">01</b>
+        </article>
+        <article class="feature-card reveal">
+          <div class="holo-icon icon-group"><span>♧</span><i></i></div><h3 data-i18n="groupTitle">Group conversations</h3><p data-i18n="groupText">Bring your circle together and keep the whole group in the loop.</p><b class="card-index">02</b>
+        </article>
+        <article class="feature-card reveal">
+          <div class="holo-icon icon-gif"><span>GIF</span><i></i></div><h3 data-i18n="gifTitle">GIFs inside messages</h3><p data-i18n="gifText">Add a little motion and personality right inside the flow of your message.</p><b class="card-index">03</b>
+        </article>
+        <article class="feature-card reveal">
+          <div class="holo-icon icon-library"><span>▤</span><i></i></div><h3 data-i18n="libraryTitle">Your creative library</h3><p data-i18n="libraryText">Keep your imported GIFs, emojis and icons together in your own collection.</p><b class="card-index">04</b>
+        </article>
+      </div>
+    </section>
+
+    <section class="section showcase" id="experience">
+      <div class="showcase-copy reveal">
+        <span class="eyebrow" data-i18n="sectionTwo">A MORE EXPRESSIVE CHAT</span>
+        <h2 data-i18n="showcaseTitle">A message can say more.</h2>
+        <p data-i18n="showcaseText">Texme lets your words and GIFs live together in the same message bubble — so the moment feels like one natural conversation.</p>
+        <ul class="check-list">
+          <li data-i18n="pointOne">Text conversations with friends</li>
+          <li data-i18n="pointTwo">GIFs displayed inline with your message</li>
+          <li data-i18n="pointThree">Emoji and icon collections</li>
+        </ul>
+      </div>
+      <div class="showcase-visual reveal">
+        <div class="ring ring-large"></div><div class="ring ring-small"></div>
+        <div class="chat-window">
+          <div class="chat-head"><span class="avatar">J</span><div><b>Jamie</b><small data-i18n="onlineLabel">In your conversations</small></div><span class="dots">•••</span></div>
+          <div class="chat-body">
+            <div class="bubble bubble-in" data-i18n="chatLineOne">You have to see this 😂</div>
+            <div class="bubble bubble-in bubble-with-gif"><span data-i18n="chatLineTwo">This is exactly how I feel</span><div class="inline-gif large-gif"><div class="gif-art">GIF</div><span>✦</span></div><small>10:42</small></div>
+            <div class="bubble bubble-out" data-i18n="chatLineThree">Hahaha, same! 💜</div>
+          </div>
+          <div class="chat-compose"><span data-i18n="composeHint">Write a message…</span><b>➤</b></div>
+        </div>
+        <div class="float-ring-object">✧</div>
+      </div>
+    </section>
+
+    <section class="section library-band">
+      <div class="library-image reveal"><img src="assets/screen-library.png" alt="Texme Library screen"></div>
+      <div class="library-copy reveal"><span class="eyebrow" data-i18n="sectionThree">YOUR PERSONAL COLLECTION</span><h2 data-i18n="libraryBandTitle">A little library of expression.</h2><p data-i18n="libraryBandText">Bring your favourite emojis, icons and animated GIFs into Texme, then keep them organised in your collection.</p><a href="#download" class="text-link"><span data-i18n="getTexme">Get Texme</span> <b>↗</b></a></div>
+    </section>
+
+    <section class="section more-section">
+      <div class="section-heading reveal"><span class="eyebrow" data-i18n="sectionFour">AND THERE’S MORE</span><h2 data-i18n="moreTitle">Little details. Better conversations.</h2><p data-i18n="moreLead">A few more things that make Texme feel like yours.</p></div>
+      <div class="more-grid">
+        <div class="more-item reveal"><span class="mini-holo">◈</span><div><h3 data-i18n="moreOneTitle">Personalise your space</h3><p data-i18n="moreOneText">Make the experience feel closer to your own style.</p></div></div>
+        <div class="more-item reveal"><span class="mini-holo">⌕</span><div><h3 data-i18n="moreTwoTitle">Find people</h3><p data-i18n="moreTwoText">Look up a username and start a conversation.</p></div></div>
+        <div class="more-item reveal"><span class="mini-holo">▣</span><div><h3 data-i18n="moreThreeTitle">Keep your collection close</h3><p data-i18n="moreThreeText">Access the creative items you have imported into your library.</p></div></div>
+      </div>
+    </section>
+
+    <section class="section download-section" id="download">
+      <div class="download-panel reveal">
+        <div class="download-copy"><span class="eyebrow" data-i18n="downloadEyebrow">READY WHEN YOU ARE</span><h2 data-i18n="downloadTitle">Your people are one download away.</h2><p data-i18n="downloadLead">Choose your device and get started with Texme.</p></div>
+        <div class="platform-grid" id="platformGrid">
+          <button class="platform-card" data-platform="android"><span class="platform-symbol">♟</span><b>Android</b><small data-i18n="apkLabel">Download APK</small><span class="platform-arrow">↓</span></button>
+          <button class="platform-card" data-platform="ios"><span class="platform-symbol">●</span><b>iOS</b><small data-i18n="ipaLabel">Download IPA</small><span class="platform-arrow">↓</span></button>
+          <button class="platform-card" data-platform="windows"><span class="platform-symbol">⊞</span><b>Windows</b><small data-i18n="exeLabel">Download EXE</small><span class="platform-arrow">↓</span></button>
+          <button class="platform-card" data-platform="macos"><span class="platform-symbol">◉</span><b>macOS</b><small data-i18n="dmgLabel">Download DMG</small><span class="platform-arrow">↓</span></button>
+          <button class="platform-card" data-platform="linux"><span class="platform-symbol">🐧</span><b>Linux</b><small data-i18n="appImageLabel">Download AppImage</small><span class="platform-arrow">↓</span></button>
+        </div>
+        <p class="download-status" id="downloadStatus" aria-live="polite"></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a class="brand footer-brand" href="#home"><img src="assets/texme-logo.png" alt=""><span>Texme</span></a>
+    <p data-i18n="footerLine">Chat. Share. Connect. Make every conversation yours.</p>
+    <span class="copyright">© <span id="year"></span> Texme</span>
+  </footer>
+  <div class="scroll-progress" id="scrollProgress"></div>
+</body>
+</html>
