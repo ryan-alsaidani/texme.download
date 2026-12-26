@@ -20,6 +20,7 @@ const translations = {
     downloadEyebrow:"READY WHEN YOU ARE",downloadTitle:"Your people are one download away.",downloadLead:"Choose your device and get started with Texme.",
     apkLabel:"Download APK",ipaLabel:"Download IPA",exeLabel:"Download EXE",dmgLabel:"Download DMG",appImageLabel:"Download AppImage",
     footerLine:"Chat. Share. Connect. Make every conversation yours.",
+    copyrightLine:"© {year} Ryan Alsaidani · Designed & Developed by Ryan Alsaidani",
     downloading:"Preparing your download…",missing:"The {file} file is not in the downloads folder yet. Add the build file and try again."
   },
   ar: {
@@ -43,6 +44,7 @@ const translations = {
     downloadEyebrow:"جاهز عندما تكون أنت",downloadTitle:"أصدقاؤك على بُعد تنزيل واحد.",downloadLead:"اختر جهازك وابدأ باستخدام Texme.",
     apkLabel:"تنزيل APK",ipaLabel:"تنزيل IPA",exeLabel:"تنزيل EXE",dmgLabel:"تنزيل DMG",appImageLabel:"تنزيل AppImage",
     footerLine:"دردش. شارك. تواصل. اجعل كل محادثة تعبّر عنك.",
+    copyrightLine:"© {year} Ryan Alsaidani · تصميم وبرمجة Ryan Alsaidani",
     downloading:"جارٍ تجهيز التنزيل…",missing:"ملف {file} غير موجود في مجلد downloads بعد. أضف ملف التطبيق ثم حاول مجدداً."
   }
 };
