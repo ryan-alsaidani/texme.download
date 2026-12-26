@@ -120,7 +120,7 @@ document.querySelectorAll(".platform-card").forEach(button => {
       if (!response.ok) throw new Error("missing");
       const link = document.createElement("a");
       link.href = path;
-      link.download = item.file;
+      link.download = platform === "android" ? "texme.apk" : item.file;
       document.body.appendChild(link);
       link.click();
       link.remove();
